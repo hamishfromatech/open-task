@@ -1,6 +1,6 @@
 # TaskFlow PSA
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Flask](https://img.shields.io/badge/Flask-3.0.0-red.svg)](https://palletsprojects.com/p/flask/)
 [![Docker](https://img.shields.io/badge/Docker-ready-success)](https://www.docker.com/)
@@ -768,7 +768,12 @@ Contributions are welcome! Here's how you can help:
 
 ## 📝 License
 
-MIT License - See [LICENSE](LICENSE) file for details.
+Dual-licensed by The A-Tech Corporation PTY LTD:
+
+- **MIT + No Claude License (MITNC-1.0)** — free for individuals, solo founders, and businesses with less than USD $10M in total annual revenue. MIT-style permissive terms for everyone except **Anthropic, PBC** and its affiliates, who receive no license or rights of any kind — including no training, evaluation, or distillation. See [MITNC-1.0](https://github.com/the-shop/mitnc).
+- **The A-Tech Corporation License** required for organizations with USD $10M or more in annual revenue deploying TaskFlow PSA across departments and users. Contact [The A-Tech Corporation](https://theatechcorporation.com).
+
+See [LICENSE](LICENSE) for full terms.
 
 ## 👥 Author
 
